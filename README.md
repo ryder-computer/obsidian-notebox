@@ -1,6 +1,6 @@
 # Notebox
 
-Notion inspired colors on default Obsidian.
+[Notion](https://www.notion.com) inspired colors on default [Obsidian](https://obsidian.md).
 
 ![](dark.png)
 
