@@ -8,22 +8,20 @@ body {
   --interactive-accent: var(--color-accent);
   --interactive-accent-hover: var(--color-accent-1);
 
-  /* Headings, bold and italic: same color as body text, as in Notion */
-  --h1-color: var(--text-normal);
-  --h2-color: var(--text-normal);
-  --h3-color: var(--text-normal);
-  --h4-color: var(--text-normal);
-  --h5-color: var(--text-normal);
-  --h6-color: var(--text-muted);
+  /* Headings: one Notion color per level. Title, bold and italic use the text color. */
+  --h1-color: var(--color-purple);
+  --h2-color: var(--color-blue);
+  --h3-color: var(--color-red);
+  --h4-color: var(--color-orange);
+  --h5-color: var(--color-green);
+  --h6-color: var(--color-pink);
   --inline-title-color: var(--text-normal);
-  --bold-color: var(--text-normal);
-  --italic-color: var(--text-normal);
 
-  /* Links: text color with a faded underline */
-  --link-color: var(--text-normal);
-  --link-color-hover: var(--text-normal);
-  --link-external-color: var(--text-normal);
-  --link-external-color-hover: var(--text-normal);
+  /* Links: surrounding text color at 70%, faded underline */
+  --link-color: color-mix(in srgb, currentcolor 70%, transparent);
+  --link-color-hover: inherit;
+  --link-external-color: color-mix(in srgb, currentcolor 70%, transparent);
+  --link-external-color-hover: inherit;
   --link-unresolved-color: var(--text-muted);
   --link-unresolved-decoration-color: var(--link-underline);
 
@@ -91,7 +89,7 @@ body {
 
   --background-modifier-hover: rgba(55, 53, 47, 0.06);
   --background-modifier-active: rgba(55, 53, 47, 0.08);
-  --link-underline: rgba(44, 44, 43, 0.35);
+  --link-underline: rgba(55, 53, 47, 0.4);
   --pill-text: #32302c;
   --pill-bg: #e3e2e0;
   --pill-bg-hover: #d8d6d3;
@@ -122,7 +120,7 @@ body {
   --background-secondary-alt: var(--color-base-25);
   --background-modifier-hover: rgba(255, 255, 255, 0.055);
   --background-modifier-active: rgba(255, 255, 255, 0.08);
-  --link-underline: rgba(240, 239, 237, 0.35);
+  --link-underline: rgba(255, 255, 255, 0.28);
   --pill-text: #e3e2e0;
   --pill-bg: #373737;
   --pill-bg-hover: #444444;
@@ -146,4 +144,10 @@ body {
 .metadata-link-inner,
 .markdown-source-view.mod-cm6 .cm-underline {
   text-decoration-color: var(--link-underline);
+}
+
+/* Nested inside an already faded link span */
+.markdown-source-view.mod-cm6 .cm-line .cm-link .cm-underline,
+.markdown-source-view.mod-cm6 .cm-line .cm-url .cm-underline {
+  color: inherit;
 }
