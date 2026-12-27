@@ -1,14 +1,13 @@
 # Notebox
 
-Notion's color palette on default Obsidian, light and dark. Colors only: no layout, font or feature changes.
+Notion's colors on default Obsidian. Light and dark. Colors only.
 
 ![Light](screenshots/light.png)
 ![Dark](screenshots/dark.png)
 
 ## Install
 
-1. Create the folder `<vault>/.obsidian/themes/Notebox/`.
-2. Copy `theme.css` and `manifest.json` into it.
-3. In Obsidian, open Settings > Appearance > Themes and select Notebox.
+1. Copy `theme.css` and `manifest.json` into `<vault>/.obsidian/themes/Notebox/`.
+2. Select Notebox in Settings > Appearance > Themes.
 
-To undo, select your previous theme in the same menu.
+To roll back, select your previous theme.

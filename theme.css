@@ -1,14 +1,14 @@
 /* Notebox: Notion's palette on default Obsidian. Colors only. */
 
 body {
-  /* Notion blue. A custom accent in Settings > Appearance overrides it. */
+  /* Default accent; the user's setting wins */
   --accent-h: 210;
   --accent-s: 77%;
   --accent-l: 51%;
   --interactive-accent: var(--color-accent);
   --interactive-accent-hover: var(--color-accent-1);
 
-  /* Headings: one Notion color per level. Title, bold and italic use the text color. */
+  /* Headings */
   --h1-color: var(--color-purple);
   --h2-color: var(--color-blue);
   --h3-color: var(--color-red);
@@ -17,7 +17,7 @@ body {
   --h6-color: var(--color-pink);
   --inline-title-color: var(--text-normal);
 
-  /* Links: surrounding text color at 70%, faded underline */
+  /* Links */
   --link-color: color-mix(in srgb, currentcolor 70%, transparent);
   --link-color-hover: inherit;
   --link-external-color: color-mix(in srgb, currentcolor 70%, transparent);
@@ -28,7 +28,7 @@ body {
   --blockquote-border-color: var(--text-normal);
   --embed-border-start: 2px solid var(--text-normal);
 
-  /* Tags: gray pill */
+  /* Tags */
   --tag-color: var(--pill-text);
   --tag-color-hover: var(--pill-text);
   --tag-background: var(--pill-bg);
@@ -51,14 +51,14 @@ body {
   --text-highlight-bg: var(--highlight-background-yellow);
 }
 
-/* Notion's text colors, shared by both modes */
+/* Shared palette */
 .theme-light,
 .theme-dark {
   --color-red: #cf5148;
   --color-orange: #d27b2d;
   --color-yellow: #cb9434;
   --color-green: #50946e;
-  --color-cyan: #3f9a9a; /* not in Notion */
+  --color-cyan: #3f9a9a; /* not a Notion color */
   --color-blue: #387dc9;
   --color-purple: #9a6bb4;
   --color-pink: #c14c8a;
@@ -85,7 +85,7 @@ body {
   --color-base-50: #91918e; /* faint text */
   --color-base-60: #7d7a75;
   --color-base-70: #5f5e5b; /* muted text */
-  --color-base-100: #2c2c2b; /* text, headings, bold */
+  --color-base-100: #2c2c2b; /* text */
 
   --background-modifier-hover: rgba(55, 53, 47, 0.06);
   --background-modifier-active: rgba(55, 53, 47, 0.08);
@@ -115,7 +115,7 @@ body {
   --color-base-50: #7d7a75; /* faint text */
   --color-base-60: #9b9a97;
   --color-base-70: #a8a8a8; /* muted text */
-  --color-base-100: #f0efed; /* text, headings, bold */
+  --color-base-100: #f0efed; /* text */
 
   --background-secondary-alt: var(--color-base-25);
   --background-modifier-hover: rgba(255, 255, 255, 0.055);
@@ -134,7 +134,7 @@ body {
   --highlight-background-purple: #3c2d47;
 }
 
-/* No Obsidian variable exists for these two */
+/* No variable for these */
 .markdown-rendered :not(pre) > code,
 .cm-s-obsidian span.cm-inline-code:not(.cm-hmd-indented-code) {
   color: var(--code-inline-text);
@@ -146,7 +146,7 @@ body {
   text-decoration-color: var(--link-underline);
 }
 
-/* Nested inside an already faded link span */
+/* Avoid fading links twice */
 .markdown-source-view.mod-cm6 .cm-line .cm-link .cm-underline,
 .markdown-source-view.mod-cm6 .cm-line .cm-url .cm-underline {
   color: inherit;
