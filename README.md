@@ -1,6 +1,6 @@
 # Notebox
 
-Notion's colors on default Obsidian. Light and dark. Colors only.
+Notion inspired colors on default Obsidian. Light and dark.
 
 ![Light](screenshots/light.png)
 ![Dark](screenshots/dark.png)
