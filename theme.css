@@ -11,8 +11,8 @@ body {
   /* Headings */
   --h1-color: var(--color-purple);
   --h2-color: var(--color-blue);
-  --h3-color: var(--color-red);
-  --h4-color: var(--color-orange);
+  --h3-color: var(--color-orange);
+  --h4-color: var(--color-red);
   --h5-color: var(--color-green);
   --h6-color: var(--color-pink);
   --inline-title-color: var(--text-normal);
